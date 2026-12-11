@@ -1,19 +1,27 @@
-# Walid Kinaan · Web Portfolio
+# Walid Kinaan | Web Portfolio
 
-I build mobile-first websites and ordering experiences for small businesses.
+I design and build mobile-first websites for small businesses, from Figma prototypes to live deployments.
 
 ## The Hungry Bear
 
-A restaurant ordering website that helps customers browse the menu, choose pizza sizes and options, and review their totals before ordering. The project also includes an admin workflow for managing order status.
+A restaurant ordering website with a customizable menu, an order summary, and an admin dashboard for managing order status.
 
-**Status:** In development. The link below is a storefront preview.
-
-[View The Hungry Bear preview](https://hungry-bear-visitor-staging.walidkinaan2002.workers.dev/)
+[View the storefront preview](https://hungry-bear-visitor-staging.walidkinaan2002.workers.dev/)
 
 ## Miss Robe Boutique
 
-An online boutique with category browsing, product search, a shopping bag, cash-on-delivery checkout, and order tracking.
+An online boutique with product search, category browsing, a shopping bag, cash-on-delivery checkout, and order tracking.
 
 [View the Miss Robe storefront](https://miss-robe-boutique.pages.dev/)
+
+## Cherry Nails
+
+A seasonal campaign that lets customers reveal a surprise offer. The owner dashboard records claims, helps prevent duplicate entries, and lets staff track redemptions.
+
+## Tools
+
+- **Figma** for wireframes, responsive layouts, and prototypes
+- **Supabase** for authentication and databases
+- **Cloudflare** for deployment
 
 [Connect on LinkedIn](https://www.linkedin.com/in/walidkinaan/)
